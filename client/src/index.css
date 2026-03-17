@@ -1,0 +1,165 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ── Themes ─────────────────────────────────────────────────────── */
+:root,
+:root[data-theme="ocean"] {
+  --bg:        #060a18;
+  --card:      #0c1628;
+  --surf:      #0f1d35;
+  --border:    #1a2d4a;
+  --hborder:   #2a4070;
+  --accent:    #00e5b4;
+  --accent2:   #29d4f5;
+  --purple:    #8877ff;
+  --sub:       #5a7299;
+  --dim:       #1a2e48;
+  --text:      #dce8ff;
+  --red:       #ff5072;
+  --green:     #00e5b4;
+  --amber:     #ffc847;
+  --p1: #00e5b4; --p2: #29d4f5; --p3: #8877ff;
+  --p4: #ffc847; --p5: #ff6ba8; --p6: #7eff8b;
+  --p7: #ff9b6b; --p8: #c084fc;
+  --accent-rgb:   0 229 180; --purple-rgb: 136 119 255;
+  --red-rgb:    255  80 114; --green-rgb:    0 229 180;
+  --amber-rgb:  255 200  71; --card-rgb:    12  22  40;
+  --p1-rgb:   0 229 180;  --p2-rgb:  41 212 245;
+  --p3-rgb: 136 119 255;  --p4-rgb: 255 200  71;
+  --p5-rgb: 255 107 168;  --p6-rgb: 126 255 139;
+  --p7-rgb: 255 155 107;  --p8-rgb: 192 132 252;
+}
+
+:root[data-theme="fire"] {
+  --bg:        #120a04;
+  --card:      #1e0f06;
+  --surf:      #281508;
+  --border:    #3d1e0a;
+  --hborder:   #5a2f12;
+  --accent:    #ff6b35;
+  --accent2:   #ffc847;
+  --purple:    #ff9b6b;
+  --sub:       #8a5a3a;
+  --dim:       #3d1e0a;
+  --text:      #ffe8d6;
+  --red:       #ff3355;
+  --green:     #ffb347;
+  --amber:     #ffd700;
+  --p1: #ff6b35; --p2: #ffc847; --p3: #ff4500;
+  --p4: #ffd700; --p5: #ff8c00; --p6: #ff1493;
+  --p7: #ff7f50; --p8: #ff6347;
+  --accent-rgb: 255 107  53; --purple-rgb: 255 155 107;
+  --red-rgb:    255  51  85; --green-rgb:  255 179  71;
+  --amber-rgb:  255 215   0; --card-rgb:    30  15   6;
+  --p1-rgb: 255 107  53; --p2-rgb: 255 200  71;
+  --p3-rgb: 255  69   0; --p4-rgb: 255 215   0;
+  --p5-rgb: 255 140   0; --p6-rgb: 255  20 147;
+  --p7-rgb: 255 127  80; --p8-rgb: 255  99  71;
+}
+
+:root[data-theme="mono"] {
+  --bg:        #0a0a0a;
+  --card:      #141414;
+  --surf:      #1c1c1c;
+  --border:    #2a2a2a;
+  --hborder:   #3a3a3a;
+  --accent:    #e2e8f0;
+  --accent2:   #94a3b8;
+  --purple:    #cbd5e1;
+  --sub:       #64748b;
+  --dim:       #1e293b;
+  --text:      #f1f5f9;
+  --red:       #ef4444;
+  --green:     #86efac;
+  --amber:     #fbbf24;
+  --p1: #f1f5f9; --p2: #94a3b8; --p3: #64748b;
+  --p4: #475569; --p5: #334155; --p6: #cbd5e1;
+  --p7: #e2e8f0; --p8: #f8fafc;
+  --accent-rgb: 226 232 240; --purple-rgb: 203 213 225;
+  --red-rgb:    239  68  68; --green-rgb:  134 239 172;
+  --amber-rgb:  251 191  36; --card-rgb:    20  20  20;
+  --p1-rgb: 241 245 249; --p2-rgb: 148 163 184;
+  --p3-rgb: 100 116 139; --p4-rgb:  71  85 105;
+  --p5-rgb:  51  65  85; --p6-rgb: 203 213 225;
+  --p7-rgb: 226 232 240; --p8-rgb: 248 250 252;
+}
+
+:root[data-theme="neon"] {
+  --bg:        #05000f;
+  --card:      #0c0020;
+  --surf:      #100028;
+  --border:    #200040;
+  --hborder:   #3a0070;
+  --accent:    #ff00ff;
+  --accent2:   #00ffff;
+  --purple:    #bf00ff;
+  --sub:       #6a30a0;
+  --dim:       #200040;
+  --text:      #f0e0ff;
+  --red:       #ff0055;
+  --green:     #00ff99;
+  --amber:     #ffee00;
+  --p1: #ff00ff; --p2: #00ffff; --p3: #ffee00;
+  --p4: #00ff99; --p5: #ff0055; --p6: #bf00ff;
+  --p7: #ff6600; --p8: #00bfff;
+  --accent-rgb: 255   0 255; --purple-rgb: 191   0 255;
+  --red-rgb:    255   0  85; --green-rgb:    0 255 153;
+  --amber-rgb:  255 238   0; --card-rgb:    12   0  32;
+  --p1-rgb: 255   0 255; --p2-rgb:   0 255 255;
+  --p3-rgb: 255 238   0; --p4-rgb:   0 255 153;
+  --p5-rgb: 255   0  85; --p6-rgb: 191   0 255;
+  --p7-rgb: 255 102   0; --p8-rgb:   0 191 255;
+}
+
+/* ── Base ────────────────────────────────────────────────────────── */
+html, body, #root {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Sora", sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+::-webkit-scrollbar-track { background: transparent; }
+input, button, select, textarea { font-family: inherit; }
+input:focus, textarea:focus, select:focus { outline: none; }
+button { cursor: pointer; }
+
+/* ── Animations ─────────────────────────────────────────────────── */
+@keyframes fadeUp   { from { opacity:0; transform:translateY(10px) } to { opacity:1; transform:translateY(0) } }
+@keyframes shimmer  { from { background-position:-800px 0 } to { background-position:800px 0 } }
+@keyframes pulse    { 0%,100% { opacity:1 } 50% { opacity:.2 } }
+@keyframes spin     { to { transform:rotate(360deg) } }
+@keyframes slideIn  { from { opacity:0; transform:translateX(-10px) } to { opacity:1; transform:translateX(0) } }
+@keyframes scaleIn  { from { opacity:0; transform:scale(.96) } to { opacity:1; transform:scale(1) } }
+
+.fade-up  { animation: fadeUp  .32s ease both; }
+.scale-in { animation: scaleIn .28s ease both; }
+.s1 { animation: fadeUp .3s .04s ease both; }
+.s2 { animation: fadeUp .3s .08s ease both; }
+.s3 { animation: fadeUp .3s .12s ease both; }
+.s4 { animation: fadeUp .3s .16s ease both; }
+.s5 { animation: fadeUp .3s .20s ease both; }
+
+/* ── Drag handle ─────────────────────────────────────────────────── */
+.drag-handle { cursor: grab; }
+.drag-handle:active { cursor: grabbing; }
+
+/* ── Skeleton ────────────────────────────────────────────────────── */
+.skeleton {
+  border-radius: 8px;
+  background: linear-gradient(90deg, var(--card) 25%, var(--surf) 50%, var(--card) 75%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s infinite;
+}
+
+/* ── Tooltip ─────────────────────────────────────────────────────── */
+.recharts-tooltip-wrapper { pointer-events: none !important; }
